@@ -5,11 +5,13 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-Our tools for high-resolution **360° ODS and VR180 ODS** production deliver correct stereo parallax with Lumen, 8K stereo frames in minutes, seamless volumetric rendering and linear HDR masters.
+TrueODS renders **360° ODS and VR180 ODS** in Unreal Engine's Movie Render Queue. The **Deferred** renderer works with Lumen to preserve stereo depth and render seamless volumetrics across the panorama, with linear HDR masters available for grading. In our 8K stereo tests it averaged **1m 53s per frame in the ward** and **2m 31s in the hangar**.
+
+**1.2.0 preview · RT Fidelity.** The upcoming update adds an optional renderer for 360° top/bottom stereo. In the hangar and ward tests, RT Fidelity kept the lighting steadier in motion than Unreal Engine Path Tracing at 128 samples and took about a third of the render time. On one RTX 5090, the hangar averaged 14m 06s per stereo frame with RT Fidelity and 42m 10s with 128-sample Path Tracing.
 
 Supported volume types include **height fog and volumetric fog, mesh-based volume materials, Local Fog Volumes, Volumetric Clouds, and VDB / Heterogeneous Volumes**. Niagara sprites and ribbons render seamlessly with default settings, using either CPU or GPU simulation. No additional configuration is needed. Particle cards for steam, rain, airborne dust and smoke, as well as custom fog effects, are also supported.
 
-<sub>Published benchmark figures were measured with plugin Version 67 (v12).</sub>
+<sub>These 1.2.0 test sequences are 8192 × 4096 per eye. Each average uses the elapsed time for the complete job divided by 28 rendered stereo frames.</sub>
 
 [Explore TRUEODS](https://github.com/trueodsofficial/trueods) · [Sample downloads](https://github.com/trueodsofficial/trueods#sample-downloads) · [Quick start](https://github.com/trueodsofficial/trueods/blob/main/docs/QUICKSTART.md) · [Get support](https://github.com/trueodsofficial/trueods/blob/main/docs/SUPPORT.md)
 
